@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "commandlog",
+  "version": "${version}",
+  "name": "CommandLog",
+  "description": "Records command-log messages that the server actually sends to this client.",
+  "authors": ["DuongZX"],
+  "contact": {
+    "sources": "https://github.com/AnNgTv/CommandLog-1.16.5"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.duongzx.commandlog.CommandLogClient"]
+  },
+  "mixins": [
+    "commandlog.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.12.12",
+    "minecraft": "1.16.5",
+    "java": ">=8",
+    "fabric": "*"
+  }
+}
